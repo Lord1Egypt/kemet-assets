@@ -1,0 +1,52 @@
+{
+  "status": "TEMPLATE - submit only after founder approval, verified source and proven address ownership",
+  "common": {
+    "tokenName": "KEMET",
+    "symbol": "KEMET",
+    "decimals": 18,
+    "website": "https://kemetforge.com",
+    "officialEmail": "REQUIRED: address on kemetforge.com",
+    "description": "KEMET is the fixed-supply ERC-20 token of the KemetForge ecosystem. Its 21,000,000 tokens are issued once, on Ethereum; KEMET on Polygon PoS and Base are bridge representations backed one-to-one by KEMET held in each official bridge escrow on Ethereum.",
+    "sector": "REQUIRED: founder choice",
+    "logo": {
+      "png64": "https://kemetforge.com/assets/kemet/logo-64.png",
+      "svg": "https://kemetforge.com/assets/kemet/logo.svg"
+    },
+    "socialProfiles": "Full URLs only; LinkedIn must show project involvement",
+    "requestType": "New/First Time"
+  },
+  "explorers": [
+    {
+      "chainId": 1,
+      "explorer": "Etherscan",
+      "form": "https://etherscan.io/tokenupdate",
+      "contract": null,
+      "prerequisites": [
+        "verify source (reports/input.json)",
+        "verify address ownership by signing the explorer message from the deployer"
+      ],
+      "fee": "free; optional paid Priority Support for 24h"
+    },
+    {
+      "chainId": 137,
+      "explorer": "PolygonScan",
+      "form": "https://polygonscan.com/tokenupdate",
+      "contract": null,
+      "prerequisites": [
+        "child token is deployed by the Polygon mapper; request replication of Etherscan data via https://polygonscan.com/contactus"
+      ],
+      "fee": "not confirmed"
+    },
+    {
+      "chainId": 8453,
+      "explorer": "BaseScan",
+      "form": "https://basescan.org/tokenupdate",
+      "contract": null,
+      "prerequisites": [
+        "verify factory-created token source",
+        "prove ownership of the address that called the factory or of the L1 contract (explorer policy to confirm)"
+      ],
+      "fee": "not confirmed"
+    }
+  ]
+}
