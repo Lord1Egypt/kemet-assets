@@ -1,1 +1,45 @@
-{"name":"KemetForge","version":{"major":0,"minor":2,"patch":0},"timestamp":null,"logoURI":"https://kemetforge.com/assets/kemet/logo.png","keywords":["kemetforge"],"tokens":[{"chainId":1,"address":null,"name":"KEMET","symbol":"KEMET","decimals":18,"logoURI":"https://kemetforge.com/assets/kemet/logo.png","extensions":{"bridgeInfo":{"137":{"tokenAddress":null},"8453":{"tokenAddress":null}}}},{"chainId":137,"address":null,"name":"KEMET","symbol":"KEMET","decimals":18,"logoURI":"https://kemetforge.com/assets/kemet/logo.png","extensions":{"bridgeInfo":{"1":{"tokenAddress":null}}}},{"chainId":8453,"address":null,"name":"KEMET","symbol":"KEMET","decimals":18,"logoURI":"https://kemetforge.com/assets/kemet/logo.png","extensions":{"bridgeInfo":{"1":{"tokenAddress":null}}}}]}
+{
+  "name": "KemetForge",
+  "version": {
+    "major": 1,
+    "minor": 0,
+    "patch": 0
+  },
+  "timestamp": "2026-12-27T18:40:18+00:00",
+  "logoURI": "https://raw.githubusercontent.com/Lord1Egypt/kemet-assets/eedd2cac8657ac071c5a179e0ddfe283edcc9002/kemet/logo.png",
+  "keywords": [
+    "kemetforge"
+  ],
+  "tokens": [
+    {
+      "chainId": 1,
+      "address": "0x1cb5e60222de7eae9EE2Da5777A5307EC7C97C0B",
+      "name": "KEMET",
+      "symbol": "KEMET",
+      "decimals": 18,
+      "logoURI": "https://raw.githubusercontent.com/Lord1Egypt/kemet-assets/eedd2cac8657ac071c5a179e0ddfe283edcc9002/kemet/logo.png",
+      "extensions": {
+        "bridgeInfo": {
+          "8453": {
+            "tokenAddress": "0x3ed13777961e4942dAce8860F36F140CB58F2a98"
+          }
+        }
+      }
+    },
+    {
+      "chainId": 8453,
+      "address": "0x3ed13777961e4942dAce8860F36F140CB58F2a98",
+      "name": "KEMET",
+      "symbol": "KEMET",
+      "decimals": 18,
+      "logoURI": "https://raw.githubusercontent.com/Lord1Egypt/kemet-assets/eedd2cac8657ac071c5a179e0ddfe283edcc9002/kemet/logo.png",
+      "extensions": {
+        "bridgeInfo": {
+          "1": {
+            "tokenAddress": "0x1cb5e60222de7eae9EE2Da5777A5307EC7C97C0B"
+          }
+        }
+      }
+    }
+  ]
+}
